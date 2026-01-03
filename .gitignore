@@ -1,0 +1,16 @@
+# Arquivos de sistema e logs
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+.env
+
+# Arquivos de configuração de IDE
+.vscode/
+.idea/
+
+# Vestígios de git anterior (arquivos corrompidos na raiz)
+HEAD
+config
+description
+index
